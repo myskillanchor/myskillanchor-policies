@@ -2,7 +2,7 @@
 
 **Effective November 30, 2026**
 
-MySkillAnchor is provided under the name DCH Enterprises. For privacy questions, contact myskillanchor@proton.me. This policy describes the MySkillAnchor mobile app for iOS and Android.
+MySkillAnchor is provided under the name DCH Enterprises. For privacy questions, contact myskillanchor@gmail.com. This policy describes the MySkillAnchor mobile app for iOS and Android.
 
 ## Information you choose to enter
 
@@ -22,15 +22,15 @@ The mobile app's saved data is excluded from standard device backups, and the cu
 
 ## Other services and contact
 
-Links to outside resources may open your browser. Those websites, your browser, your device operating system, and Apple or Google services operate under their own privacy practices. If you email myskillanchor@proton.me, your message and email address are handled by our email provider so we can respond. Please consider the sensitivity of what you include in email.
+Links to outside resources may open your browser. Those websites, your browser, your device operating system, and Apple or Google services operate under their own privacy practices. If you email myskillanchor@gmail.com, your message and email address are handled by our email provider so we can respond. Please consider the sensitivity of what you include in email.
 
 ## Adults
 
-MySkillAnchor is intended for adults 18 and older. It is not intended for children. If you have a concern about information sent to us by a child, contact myskillanchor@proton.me.
+MySkillAnchor is intended for adults 18 and older. It is not intended for children. If you have a concern about information sent to us by a child, contact myskillanchor@gmail.com.
 
 ## Changes and questions
 
-We may update this policy as the app changes and will post the updated version with its effective date here. For questions or requests regarding information you have sent to us, contact myskillanchor@proton.me. Your applicable privacy rights remain available.
+We may update this policy as the app changes and will post the updated version with its effective date here. For questions or requests regarding information you have sent to us, contact myskillanchor@gmail.com. Your applicable privacy rights remain available.
 
 ---
 
@@ -38,7 +38,7 @@ We may update this policy as the app changes and will post the updated version w
 
 **Effective November 30, 2026**
 
-MySkillAnchor is provided under the name DCH Enterprises. Questions may be sent to myskillanchor@proton.me. The app is intended for adults 18 and older.
+MySkillAnchor is provided under the name DCH Enterprises. Questions may be sent to myskillanchor@gmail.com. The app is intended for adults 18 and older.
 
 ## Educational self-help
 
@@ -58,4 +58,4 @@ Features may change or become unavailable, and the app may contain errors. Nothi
 
 ## Contact and changes
 
-Contact myskillanchor@proton.me with questions. Updated terms may be posted on this page with an effective date.
+Contact myskillanchor@gmail.com with questions. Updated terms may be posted on this page with an effective date.
